@@ -23,7 +23,8 @@
 
 ## Open-Source Standards Dataset
 
-- **[`chinarailgrid/china-railway-power-standards-crosswalk`](https://github.com/chinarailgrid/china-railway-power-standards-crosswalk)** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25724361.svg)](https://doi.org/10.5281/zenodo.25724361): Machine-readable CSV/JSON bibliographic dataset covering **784 curated Chinese railway &amp; power standards** (270 CRCC-cited standards, 430 official IEC/EN/ISO adoption mappings, lifecycle `replaces`/`replaced_by` chains), 16 manufacturing hubs, 38 equipment subcategories, and 16 PDF-verified cross-standard procurement guides (`CC-BY-4.0`, archived on [Zenodo](https://zenodo.org/records/25724362)).
+- **[`chinarailgrid/china-railway-power-standards-crosswalk`](https://github.com/chinarailgrid/china-railway-power-standards-crosswalk)** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25724361.svg)](https://doi.org/10.5281/zenodo.25724361): Machine-readable CSV/JSON bibliographic dataset covering **784 curated Chinese railway &amp; power standards** (270 CRCC-cited standards, 430 official IEC/EN/ISO adoption mappings, lifecycle `replaces`/`replaced_by` chains), 16 manufacturing hubs, 38 equipment subcategories, and 16 PDF-verified cross-standard procurement guides (`CC-BY-4.0`).
+- **Mirrors &amp; Permanent Archival**: [Zenodo DOI `10.5281/zenodo.25724361`](https://doi.org/10.5281/zenodo.25724361) · [Hugging Face Datasets](https://huggingface.co/datasets/chinarailgrid/china-railway-power-standards-crosswalk) · [Kaggle](https://www.kaggle.com/datasets/chinarailgrid/china-railway-and-power-standards-crosswalk) · [DEV Community (`@chinarailgrid`)](https://dev.to/chinarailgrid)
 
 ## Platform Entry Points
 
