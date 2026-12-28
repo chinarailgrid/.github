@@ -21,10 +21,15 @@
 - **Power Grid &amp; Traction Substations**: Power and traction transformers (`IEC 60076` / `GB/T 1094`), HV/MV/DC switchgear (`IEC 62271-200`, `IEC 61992`), porcelain and composite insulators (`IEC 60815` / `GB/T 26218`), and surge arresters
 - **Rolling Stock &amp; Traction Drives**: Pantographs &amp; carbon contact strips (`GB/T 21561.1-2025`, `TB/T 1842.3-2016`), PMSM traction motors, braking systems, and bogie components
 
-## Open-Source Standards Dataset
+## Open-Source Railway &amp; Power Data Trilogy (`CC-BY-4.0`)
 
-- **[`chinarailgrid/china-railway-power-standards-crosswalk`](https://github.com/chinarailgrid/china-railway-power-standards-crosswalk)** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25724361.svg)](https://doi.org/10.5281/zenodo.25724361): Machine-readable CSV/JSON bibliographic dataset covering **784 curated Chinese railway &amp; power standards** (270 CRCC-cited standards, 430 official IEC/EN/ISO adoption mappings, lifecycle `replaces`/`replaced_by` chains), 16 manufacturing hubs, 38 equipment subcategories, and 16 PDF-verified cross-standard procurement guides (`CC-BY-4.0`).
-- **Mirrors &amp; Permanent Archival**: [Zenodo DOI `10.5281/zenodo.25724361`](https://doi.org/10.5281/zenodo.25724361) · [Hugging Face Datasets](https://huggingface.co/datasets/chinarailgrid/china-railway-power-standards-crosswalk) · [Kaggle](https://www.kaggle.com/datasets/chinarailgrid/china-railway-and-power-standards-crosswalk) · [DEV Community (`@chinarailgrid`)](https://dev.to/chinarailgrid)
+| Open Dataset | Scale | Mirrors &amp; Permanent Archival |
+|---|---|---|
+| **[`china-railway-power-standards-crosswalk`](https://github.com/chinarailgrid/china-railway-power-standards-crosswalk)** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25724361.svg)](https://doi.org/10.5281/zenodo.25724361) | 784 curated standards (270 CRCC-cited, 430 IEC/EN/ISO adoptions, 84 replacement chains) · 38 hubs · 16 procurement guides · 16 manufacturing clusters | [Zenodo DOI](https://doi.org/10.5281/zenodo.25724361) · [Hugging Face](https://huggingface.co/datasets/chinarailgrid/china-railway-power-standards-crosswalk) · [Kaggle](https://www.kaggle.com/datasets/chinarailgrid/china-railway-and-power-standards-crosswalk) |
+| **[`china-railway-power-standards-citation-graph`](https://github.com/chinarailgrid/china-railway-power-standards-citation-graph)** | **5,013 standard nodes** across 47 issuing series · **48,145 directed normative citation edges** · **1,945 acyclic supersession DAG edges** · PageRank centrality (`13,594` unified graph nodes) | [GitHub](https://github.com/chinarailgrid/china-railway-power-standards-citation-graph) · [Hugging Face](https://huggingface.co/datasets/chinarailgrid/china-railway-power-standards-citation-graph) · [Kaggle](https://www.kaggle.com/datasets/chinarailgrid/china-railway-power-standards-citation-graph) |
+| **[`china-crcc-railway-certification-registry`](https://github.com/chinarailgrid/china-crcc-railway-certification-registry)** | **5,190 active CRCC railway certificates** · **288 bilingual certification rules** · **30 categories** · **531 normalized standards** · **1,208 certified OEMs** | [GitHub](https://github.com/chinarailgrid/china-crcc-railway-certification-registry) · [Hugging Face](https://huggingface.co/datasets/chinarailgrid/china-crcc-railway-certification-registry) · [Kaggle](https://www.kaggle.com/datasets/chinarailgrid/china-crcc-railway-certification-registry) |
+
+- **Technical Articles &amp; Release Notes**: [DEV Community (`@chinarailgrid`)](https://dev.to/chinarailgrid) · **Verified Corpora Hub**: [isot.si](https://isot.si/)
 
 ## Platform Entry Points
 
@@ -64,4 +69,5 @@
 - **YouTube**: [https://www.youtube.com/@ChinaRailgrid](https://www.youtube.com/@ChinaRailgrid)
 - **Facebook**: [https://www.facebook.com/ChinaRailGrid](https://www.facebook.com/ChinaRailGrid)
 - **TikTok**: [https://www.tiktok.com/@chinarailgrid](https://www.tiktok.com/@chinarailgrid)
+- **Engineering &amp; Verified Corpora Ecosystem**: Powered by [https://isot.si/](https://isot.si/)
 - **Contact**: [support@chinarailgrid.com](mailto:support@chinarailgrid.com)
